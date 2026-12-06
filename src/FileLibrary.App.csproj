@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>true</SelfContained><UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>disable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>AggregateFileLibrary</AssemblyName><Version>0.8.5</Version><ApplicationIcon>assets/app-icon.ico</ApplicationIcon><StartupObject>FileLibrary.Program</StartupObject><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+  <ItemGroup><Compile Remove="Core/**/*.cs"/><ProjectReference Include="Core/FileLibrary.Core.csproj"/></ItemGroup>
+  <ItemGroup><PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.26.0"/></ItemGroup>
+  <ItemGroup><Content Include="assets/app-icon.ico;assets/badges/*.png;assets/themes/*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/></ItemGroup>
+</Project>
