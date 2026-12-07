@@ -12,7 +12,7 @@ try {
     if (-not $PublishRoot) { $PublishRoot = Join-Path $project 'publish/win-x64' }
     & dotnet restore $app -r win-x64 -p:SelfContained=true --configfile $config --locked-mode
     if ($LASTEXITCODE -ne 0) { throw "Restore failed ($LASTEXITCODE)." }
-    & dotnet publish $app -c Release -r win-x64 --self-contained true --no-restore -o $PublishRoot
+    & dotnet publish $app -c Release -r win-x64 --self-contained true --no-restore -p:DebugType=none -p:DebugSymbols=false -p:Deterministic=true -p:ContinuousIntegrationBuild=true -o $PublishRoot
     if ($LASTEXITCODE -ne 0) { throw "Publish failed ($LASTEXITCODE)." }
     & (Join-Path $PSScriptRoot 'collect-notices.ps1') -PublishRoot $PublishRoot
 } finally { Pop-Location }
