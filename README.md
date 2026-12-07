@@ -4,7 +4,7 @@
 
 - **运行平台**：Windows 10 / Windows 11（64 位）
 - **技术栈**：.NET 10 WPF · SQLite · ONNX Runtime（可选）
-- **许可证**：[MIT License](LICENSE)
+- **许可证**：[Apache License 2.0](LICENSE)
 
 ## 界面预览
 
@@ -80,7 +80,7 @@ $evidence = Join-Path ([IO.Path]::GetTempPath()) ('filelib-smoke-' + [guid]::New
 
 ## 许可与说明
 
-- 本项目源码以 [MIT License](LICENSE) 开源（`Copyright (c) 2026 Studio 8010`）。重新构建或分发二进制包时，需随包保留 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 `licenses\` 中的第三方声明。
+- 本项目源码以 [Apache License 2.0](LICENSE) 开源（`Copyright 2026 Studio 8010`）。重新构建或分发二进制包时，需随包保留 [LICENSE](LICENSE)、[NOTICE](NOTICE)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 `licenses\` 中的第三方声明。
 - 本仓库及发布包不包含 FFmpeg 二进制；如需打包分发含 FFmpeg 的版本，请自行遵守对应的 GPL/LGPL 条款。
 - 可选的 InsightFace `buffalo_l`（`det_10g.onnx` / `w600k_r50.onnx`）官方预训练权重仅限非商业研究用途；其余动漫角色模型遵循各自上游的 MIT / OpenRAIL 协议。
 - 隐私空间密码仅用于限制应用内视图访问，不等同于磁盘加密；启用外部 AI 接口时，会将选中项的文件名、标签及媒体摘要（视觉模式下含缩略图）发送至所配置的服务地址。
